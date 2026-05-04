@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<title>كلامي إلج ❤️</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:
+    radial-gradient(circle at top,#fff0f5,#ffb3c6 40%,#ff4d88);
+  color:white;
+  padding:25px 15px;
+}
+
+h1{
+  text-align:center;
+  font-size:34px;
+  margin-bottom:20px;
+  text-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+
+.text-box{
+  max-width:850px;
+  margin:0 auto 35px;
+  background:rgba(255,255,255,.3);
+  padding:25px;
+  border-radius:25px;
+  backdrop-filter:blur(15px);
+  text-align:center;
+  line-height:2;
+  font-size:19px;
+  box-shadow:0 15px 40px rgba(0,0,0,.2);
+}
+
+.gallery{
+  max-width:1000px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:22px;
+}
+
+.card{
+  background:white;
+  padding:8px;
+  border-radius:10px;
+  box-shadow:0 15px 30px rgba(0,0,0,.3);
+  transform:rotate(var(--r));
+  transition:.3s;
+}
+
+.card:hover{
+  transform:rotate(0deg) scale(1.05);
+}
+
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.92);
+  display:none;
+  justify-content:center;
+  align-items:center;
+  z-index:999;
+  padding:15px;
+}
+
+.modal-content{
+  text-align:center;
+  max-width:850px;
+  width:100%;
+}
+
+.modal img{
+  max-width:95%;
+  max-height:78vh;
+  border-radius:16px;
+}
+
+#imgText{
+  margin-top:15px;
+  font-size:19px;
+  line-height:1.9;
+}
+
+.close{
+  position:fixed;
+  top:20px;
+  right:20px;
+  background:#ff4d88;
+  color:white;
+  border:none;
+  padding:12px 18px;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+.next{
+  display:block;
+  margin:45px auto;
+  padding:16px 35px;
+  background:white;
+  color:#d6005c;
+  border:none;
+  border-radius:35px;
+  font-size:18px;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+</style>
+</head>
+
+<body>
+
+<h1>كلامي إلج ❤️</h1>
+
+<div class="text-box">
+  كلا هواي منج حلو وما ينعد ويا كثر الكلام الي فرحتيني بي هذا هو جزء كلش كلش بسيط من الكلام الي حبيتة منج اني احب دائما اخلي هل اشياء يمي لانهة تهمني وهواي احبهة احب ارجع واشوف كلامج لانه لو نعاد علية الف مرة حيضل يفرحني ورح اضل ابتسم كل ما اعيدة ❤️  
+</div>
+
+<div class="gallery">
+
+<div class="card" style="--r:-3deg"><img src="love/love1.jpg" onclick="openImg(this.src,'هنا كتلهة اني احبج وجان اول مرة ترد هيج')"></div>
+<div class="card" style="--r:4deg"><img src="love/love2.jpg" onclick="openImg(this.src,'هنا جان عيد ميلادهة وغيرت المكان علمودي كتلهة غيرتي المكان علمودي؟ وهذا جان ردهة')"></div>
+<div class="card" style="--r:-2deg"><img src="love/love3.jpg" onclick="openImg(this.src,'وهنا دتشوفني هي شلون تحبني')"></div>
+<div class="card" style="--r:5deg"><img src="love/love4.jpg" onclick="openImg(this.src,'هنا صارت مشكلة وكلتلهة لا تتغيرين علية احبج مثل ما انتِ')"></div>
+<div class="card" style="--r:-4deg"><img src="love/love5.jpg" onclick="openImg(this.src,'هنا ضليت فترة اكلهة احب الشعر السرح وبيوم عيد ملادهة سوتة سرح')"></div>
+
+<div class="card" style="--r:3deg"><img src="love/love6.jpg" onclick="openImg(this.src,'هنا صار وياها مشكلة واني جنت ادعمهة')"></div>
+<div class="card" style="--r:-2deg"><img src="love/love7.jpg" onclick="openImg(this.src,'وهنا دزيتلهة صورة روان محجبة كتلهة اريد اشوف هيج فد يوم')"></div>
+<div class="card" style="--r:4deg"><img src="love/love8.jpg" onclick="openImg(this.src,'وهنا قبل ما نحضن بعض')"></div>
+<div class="card" style="--r:2deg"><img src="love/love10.jpg" onclick="openImg(this.src,'وهنا اول مرة تكلي احبك بيهة')"></div>
+
+</div>
+
+<button class="next" onclick="go()">آخر شي 🎵</button>
+
+<div class="modal" id="modal">
+  <button class="close" onclick="closeImg()">إغلاق</button>
+  <div class="modal-content">
+    <img id="imgBox">
+    <p id="imgText"></p>
+  </div>
+</div>
+
+<script>
+function openImg(src,text){
+  document.getElementById("modal").style.display="flex";
+  document.getElementById("imgBox").src=src;
+  document.getElementById("imgText").innerText=text;
+}
+
+function closeImg(){
+  document.getElementById("modal").style.display="none";
+}
+
+function go(){
+  window.location.href = "music.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<title>مكالماتنا 📞</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:
+    radial-gradient(circle at top,#ffd6e0,#ff8fab 45%,#d6005c);
+  color:white;
+  padding:25px 15px;
+}
+
+h1{
+  text-align:center;
+  font-size:34px;
+  margin-bottom:20px;
+  text-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+
+.text-box{
+  max-width:850px;
+  margin:0 auto 35px;
+  background:rgba(255,255,255,.24);
+  padding:22px;
+  border-radius:22px;
+  backdrop-filter:blur(12px);
+  text-align:center;
+  line-height:1.9;
+  font-size:18px;
+  box-shadow:0 15px 35px rgba(0,0,0,.18);
+}
+
+.gallery{
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(135px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:8px;
+  border-radius:10px;
+  box-shadow:0 15px 30px rgba(0,0,0,.3);
+  transform:rotate(var(--r));
+  transition:.3s;
+}
+
+.card:hover{
+  transform:rotate(0deg) scale(1.05);
+}
+
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:6px;
+  cursor:pointer;
+  display:block;
+}
+
+.modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.92);
+  display:none;
+  justify-content:center;
+  align-items:center;
+  z-index:999;
+  padding:15px;
+}
+
+.modal-content{
+  text-align:center;
+  max-width:900px;
+  width:100%;
+}
+
+.modal img{
+  max-width:95%;
+  max-height:78vh;
+  border-radius:16px;
+  box-shadow:0 0 35px rgba(255,255,255,.25);
+}
+
+#imgText{
+  margin-top:15px;
+  font-size:18px;
+  line-height:1.8;
+  color:white;
+}
+
+.close{
+  position:fixed;
+  top:20px;
+  right:20px;
+  background:#ff4d88;
+  color:white;
+  border:none;
+  padding:11px 18px;
+  border-radius:25px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+.next{
+  display:block;
+  margin:45px auto 10px;
+  padding:15px 34px;
+  background:white;
+  color:#d6005c;
+  border:none;
+  border-radius:35px;
+  font-size:18px;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+@media(max-width:600px){
+  h1{font-size:27px;}
+  .gallery{
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+  }
+  .card img{height:160px;}
+}
+</style>
+</head>
+
+<body>
+
+<h1>مكالماتنا الحلوة 📞💗</h1>
+
+<div class="text-box">
+    هنا جانت احلا لحضاتنة كل ما اشوف عدد الساعات الي جنة نقضيهة بالمكالمة اضل اتحسر واضوج لان بيوم من الايام دمرت اشياء هواي بدون ما اقصد بسبب تصرف غبي مني خربت هواي اشياء بيننة بس ما يهم تضل هاي احلا الذكريات بيننة 
+</div>
+
+<div class="gallery">
+
+<div class="card" style="--r:-4deg"><img src="calls/call1.jpg" onclick="openImg(this.src,'2025/12/28')"></div>
+<div class="card" style="--r:3deg"><img src="calls/call2.jpg" onclick="openImg(this.src,'2025/12/29')"></div>
+<div class="card" style="--r:-2deg"><img src="calls/call3.jpg" onclick="openImg(this.src,'2025/12/29')"></div>
+<div class="card" style="--r:4deg"><img src="calls/call4.jpg" onclick="openImg(this.src,'2025/12/28')"></div>
+<div class="card" style="--r:-3deg"><img src="calls/call5.jpg" onclick="openImg(this.src,'2025/12/30')"></div>
+
+<div class="card" style="--r:2deg"><img src="calls/call6.jpg" onclick="openImg(this.src,'2026/1/5')"></div>
+<div class="card" style="--r:-5deg"><img src="calls/call7.jpg" onclick="openImg(this.src,'2026/1/6')"></div>
+<div class="card" style="--r:4deg"><img src="calls/call8.jpg" onclick="openImg(this.src,'2026/1/8')"></div>
+<div class="card" style="--r:-2deg"><img src="calls/call9.jpg" onclick="openImg(this.src,'2026/1/6')"></div>
+<div class="card" style="--r:3deg"><img src="calls/call10.jpg" onclick="openImg(this.src,'2026/1/13')"></div>
+
+<div class="card" style="--r:-4deg"><img src="calls/call11.jpg" onclick="openImg(this.src,'2026/1/9')"></div>
+<div class="card" style="--r:5deg"><img src="calls/call12.jpg" onclick="openImg(this.src,'2026/1/10')"></div>
+<div class="card" style="--r:-3deg"><img src="calls/call13.jpg" onclick="openImg(this.src,'2026/1/6')"></div>
+<div class="card" style="--r:2deg"><img src="calls/call14.jpg" onclick="openImg(this.src,'2026/1/20')"></div>
+<div class="card" style="--r:-5deg"><img src="calls/call15.jpg" onclick="openImg(this.src,'2026/1/21')"></div>
+
+<div class="card" style="--r:4deg"><img src="calls/call16.jpg" onclick="openImg(this.src,'2026/1/24')"></div>
+<div class="card" style="--r:-2deg"><img src="calls/call17.jpg" onclick="openImg(this.src,'2026/1/25')"></div>
+<div class="card" style="--r:3deg"><img src="calls/call18.jpg" onclick="openImg(this.src,'2026/1/28')"></div>
+<div class="card" style="--r:-4deg"><img src="calls/call19.jpg" onclick="openImg(this.src,'2026/1/25')"></div>
+<div class="card" style="--r:2deg"><img src="calls/call20.jpg" onclick="openImg(this.src,'2026/1/25')"></div>
+
+<div class="card" style="--r:-3deg"><img src="calls/call21.jpg" onclick="openImg(this.src,'2026/1/29')"></div>
+<div class="card" style="--r:5deg"><img src="calls/call22.jpg" onclick="openImg(this.src,'2026/1/24')"></div>
+<div class="card" style="--r:-2deg"><img src="calls/call23.jpg" onclick="openImg(this.src,'2026/1/6')"></div>
+<div class="card" style="--r:3deg"><img src="calls/call24.jpg" onclick="openImg(this.src,'2026/2/1')"></div>
+<div class="card" style="--r:-4deg"><img src="calls/call25.jpg" onclick="openImg(this.src,'2025/12/27 هنا ذكرى لاول واطل مكالمة بيننة')"></div>
+
+</div>
+
+<button class="next" onclick="go()">التالي ➜</button>
+
+<div class="modal" id="modal">
+  <button class="close" onclick="closeImg()">إغلاق</button>
+  <div class="modal-content">
+    <img id="imgBox">
+    <p id="imgText"></p>
+  </div>
+</div>
+
+<script>
+function openImg(src,text){
+  document.getElementById("modal").style.display="flex";
+  document.getElementById("imgBox").src=src;
+  document.getElementById("imgText").innerText=text;
+}
+
+function closeImg(){
+  document.getElementById("modal").style.display="none";
+}
+
+function go(){
+  window.location.href = "childhood.html";
+}
+</script>
+
+</body>
+</html>

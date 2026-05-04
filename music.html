@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<title>أغانينا 🎵</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  overflow:hidden;
+
+  background:
+    radial-gradient(circle at top,#ffd1dc,#ff8fab 40%,#ff4d88);
+}
+
+/* القلوب */
+.hearts{
+  position:absolute;
+  inset:0;
+  z-index:0;
+}
+
+.heart{
+  position:absolute;
+  color:rgba(255,255,255,.5);
+  animation:fall linear infinite;
+}
+
+@keyframes fall{
+  from{transform:translateY(-10vh);}
+  to{transform:translateY(110vh);}
+}
+
+/* البوكس */
+.box{
+  position:relative;
+  z-index:2;
+  width:90%;
+  max-width:500px;
+  text-align:center;
+  padding:35px 25px;
+
+  background:rgba(255,255,255,.25);
+  backdrop-filter:blur(15px);
+  border-radius:30px;
+  box-shadow:0 25px 60px rgba(0,0,0,.3);
+}
+
+h1{
+  font-size:28px;
+  margin-bottom:20px;
+}
+
+p{
+  margin-bottom:20px;
+  line-height:1.8;
+}
+
+audio{
+  width:100%;
+  margin-top:20px;
+}
+
+button{
+  margin-top:25px;
+  padding:14px 30px;
+  border:none;
+  border-radius:30px;
+  background:white;
+  color:#d6005c;
+  font-size:17px;
+  font-weight:bold;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="box">
+  <h1>أغنيتنا 🎶</h1>
+
+  <p>
+    هاي الاغنية الي غنيتيهة الي وكل ما اسمعهة افرح<br> ومرات ابجي هم واكول محلا صوتهة احب كلشي يتعلق بيج 
+  </p>
+
+  <audio controls>
+    <source src="music/song1.mp3" type="audio/mpeg">
+  </audio>
+
+  <button onclick="goHome()">رجوع للبداية 💗</button>
+</div>
+
+<script>
+function goHome(){
+  window.location.href = "index.html";
+}
+
+/* قلوب */
+const hearts = document.getElementById("hearts");
+
+for(let i=0;i<40;i++){
+  let h = document.createElement("div");
+  h.className="heart";
+  h.innerHTML="❤";
+
+  h.style.left=Math.random()*100+"%";
+  h.style.fontSize=(15+Math.random()*25)+"px";
+  h.style.animationDuration=(5+Math.random()*6)+"s";
+
+  hearts.appendChild(h);
+}
+</script>
+
+</body>
+</html>
